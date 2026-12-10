@@ -1,0 +1,25 @@
+site_name: Abstract Algebra — An Integrated Approach
+site_description: Study notes and exercise solutions for Abstract Algebra — An Integrated Approach.
+theme: readthedocs
+
+nav:
+  - Home: index.md
+  - Chapter 01 Notes: ch01notes.md
+  - Chapter 01 Exercises: ch01ex.md
+  - Unsolved: unsolved.md
+  - Proof Techniques: proof-techniques.md
+
+# Order matters: config must run before the MathJax bundle.
+extra_javascript:
+  - javascripts/mathjax-config.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js
+
+markdown_extensions:
+  - mdx_math:
+      enable_dollar_delimiter: true
+
+# Uncomment after creating your GitHub repository; adjust the URLs if needed.
+site_url: https://eroicaleo.github.io/abstract-algebra-integrated-approach/
+repo_name: GitHub
+repo_url: https://github.com/eroicaleo/abstract-algebra-integrated-approach/
+edit_uri: blob/main/docs/
